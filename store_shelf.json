@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "gasstationanomaly:block/store_shelf" },
+    "facing=east": { "model": "gasstationanomaly:block/store_shelf", "y": 90 },
+    "facing=south": { "model": "gasstationanomaly:block/store_shelf", "y": 180 },
+    "facing=west": { "model": "gasstationanomaly:block/store_shelf", "y": 270 }
+  }
+}

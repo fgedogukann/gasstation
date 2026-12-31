@@ -1,0 +1,7 @@
+{
+  "itemGroup.gasstationanomaly": "Gas Station",
+  "item.gasstationanomaly.egg_pack": "Egg Pack",
+  "block.gasstationanomaly.store_shelf": "Store Shelf",
+  "tooltip.gasstationanomaly.price": "Price: %s TL",
+  "message.gasstationanomaly.shelf_stock": "Shelf stock: %s / %s"
+}

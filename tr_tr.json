@@ -1,0 +1,7 @@
+{
+  "itemGroup.gasstationanomaly": "Benzin İstasyonu",
+  "item.gasstationanomaly.egg_pack": "Yumurta Kolisi",
+  "block.gasstationanomaly.store_shelf": "Market Rafı",
+  "tooltip.gasstationanomaly.price": "Fiyat: %s TL",
+  "message.gasstationanomaly.shelf_stock": "Raf stoku: %s / %s"
+}
